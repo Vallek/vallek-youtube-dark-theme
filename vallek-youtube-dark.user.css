@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Youtube Dark Theme by Vallek
 @namespace      github.com/openstyles/stylus
-@version        1.2.8
+@version        1.2.9
 @description    Dark Theme for Youtube
 @author         Vallek
 ==/UserStyle== */
@@ -68,6 +68,7 @@
   .ytTabShapeTabSelected,
   .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextTonal,
   .yt-community-post-section-renderer,
+  td.style-scope.ytd-about-channel-renderer,
   span,
   h1, h2, h3, h4,
   a {
